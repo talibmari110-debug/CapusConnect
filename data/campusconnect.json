@@ -1,0 +1,493 @@
+{
+  "campusConnect": {
+    "banner": {
+      "welcomeMessage": "Welcome to campusConnect – Stay Updated, Stay Involved!",
+      "banners": [
+        {
+          "id": 1,
+          "title": "TechFest 2025",
+          "image": "TechFest Banner 2025.jpeg"
+        },
+        {
+          "id": 2,
+          "title": "Cultural Week 2025",
+          "image": "culture.jfif"
+        },
+        {
+          "id": 3,
+          "title": "Tech Drone",
+          "image": "Drone.jfif"
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": 1,
+        "name": "TechFest Drone 2025",
+        "date": "2025-11-20",
+        "endDate": "2025-11-22",
+        "time": "10:00 AM - 4:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Computer Science",
+        "category": "Academic",
+        "description": "A showcase of student innovations including coding, robotics, and AI projects.",
+        "organizer": "CS Department",
+        "image": "Drone.jfif",
+         "accessibleTo": ["Student", "Faculty", "Public"]
+      },
+      {
+        "id": 2,
+        "name": "Cultural Week",
+        "date": "2025-11-21",
+        "endDate": "2025-11-23",
+        "time": "6:00 PM - 10:00 PM",
+        "venue": "Open Air Theatre",
+        "department": "Arts & Culture Club",
+        "category": "Cultural",
+        "description": "An entire week of cultural performances including dance, music, and drama.",
+        "organizer": "Arts & Culture Club",
+        "image": "culture.jfif",
+         "accessibleTo": ["Student", "Faculty", "Public"]
+      },
+      {
+        "id": 3,
+        "name": "Inter-College Sports Meet",
+       "date": "2025-09-8",
+        "endDate": "2025-09-9",
+        "time": "9:00 AM - 5:00 PM",
+        "venue": "Sports Ground",
+        "department": "Sports Department",
+        "category": "Sports",
+        "description": "Annual inter-college competition with cricket, football, and athletics.",
+        "organizer": "Sports Department",
+        "image": "sports.jpg",
+         "accessibleTo": ["Student", "Faculty", "Public"]
+      },
+
+      {
+        "id": 4,
+        "name": "Contest Azam  2024",
+       "date": "2024-09-8",
+        "endDate": "2024-09-9",
+        "time": "9:00 AM - 5:00 PM",
+        "venue": "Aptech Shahrah Faisal",
+        "department": "Tech Department",
+        "category": "Academic",
+        "description": "Annual Competition to show case telent",
+        "organizer": "CS Department",
+        "image": "TechFest Banner 2025.jpeg",
+         "accessibleTo": ["Student", "Public"]
+      },
+
+      {
+        "id": 5,
+        "name": "Makeup competition 2025",
+        "date": "2025-12-14",
+        "endDate": "2025-12-14",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Makeup",
+        "category": "Departmental",
+        "description": "A showcase of student innovations including Beauty.",
+        "organizer": "Art Department",
+        "image": "mackup.webp",
+         "accessibleTo": ["Student", "Public"]
+      },
+      {
+        "id": 6,
+        "name": "Music competition 2025",
+        "date": "2025-12-14",
+        "endDate": "2025-12-14",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Music",
+        "category": "Departmental",
+        "description": "A showcase of students's raw talent and definition of pure passion.",
+        "organizer": "Art Department",
+        "image": "Screenshot (1).png",
+         "accessibleTo": ["Student", "Public"]
+      },
+       {
+        "id": 7,
+        "name": "Boardgame competition 2024",
+        "date": "2024-3-1",
+        "endDate": "2024-3-1",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Sports",
+        "category": "Sports",
+        "description": "A showcase of students intelligence and definition of pure passion.",
+        "organizer": "Sports Department",
+        "image": "boardgame.jpeg",
+         "accessibleTo": ["Student", "Public"]
+      },
+       {
+        "id": 8,
+        "name": "dance competition 2025",
+        "date": "2025-12-14",
+        "endDate": "2025-12-14",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Dance",
+        "category": "Departmental",
+        "description": "A showcase of students raw talent and definition of pure passion.",
+        "organizer": "Art Department",
+        "image": "dance.jpeg",
+         "accessibleTo": ["Student", "Public"]
+      },
+       {
+        "id": 9,
+        "name": "Music competition 2025",
+        "date": "2025-12-14",
+        "endDate": "2025-12-14",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Music",
+        "category": "Music",
+        "description": "A showcase of students raw talent and definition of pure passion.",
+        "organizer": "Art Department",
+        "image": "art event.jpeg",
+         "accessibleTo": ["Student", "Public"]
+      },
+      {
+        "id": 10,
+        "name": "Dance competition 2023",
+        "date": "2023-4-3",
+        "endDate": "2023-4-3",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Dance",
+        "category": "Departmental",
+        "description": "A showcase of students incredible talent and definition of pure passion.",
+        "organizer": "Art Department",
+        "image": "dance competetion.jpeg",
+         "accessibleTo": ["Student", "Public"]
+      },
+      {
+        "id": 11,
+        "name": "Speaking competition 2024",
+        "date": "2024-4-3",
+        "endDate": "2023-4-3",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Speech",
+        "category": "Departmental",
+        "description": "A showcase of students incredible talent and definition of pure passion.",
+        "organizer": "Music Department",
+        "image": "speaking competetion.jpeg",
+         "accessibleTo": ["Student", "Public"]
+      },
+       {
+        "id": 12,
+        "name": "Speech Contest 2023",
+        "date": "2023-4-3",
+        "endDate": "2023-4-3",
+        "time": "06:00 PM - 9:00 PM",
+        "venue": "Main Auditorium",
+        "department": "Speech",
+        "category": "Departmental",
+        "description": "A showcase of students incredible talent and definition of pure passion.",
+        "organizer": "Music Department",
+        "image": "speech contest.jpeg",
+         "accessibleTo": ["Student", "Public"]
+      }
+      
+    ],
+    "gallery": [
+      {
+        "year": "2023-24",
+        "category": "Technical",
+        "images": [
+          "images/gallery/2023/tech1.jpg",
+          "images/gallery/2023/tech2.jpg"
+        ]
+      },
+      {
+        "year": "2023-24",
+        "category": "Cultural",
+        "images": [
+          "images/gallery/2023/cultural1.jpg",
+          "images/gallery/2023/cultural2.jpg"
+        ]
+      },
+      {
+        "year": "2024-25",
+        "category": "Sports",
+        "images": [
+          "images/gallery/2024/sports1.jpg",
+          "images/gallery/2024/sports2.jpg"
+        ]
+      }
+    ],
+ "contacts": [
+  {
+    "id": 1,
+    "name": "Dr. Ayesha Khan",
+    "designation": "Head of Computer Science Dept.",
+    "department": "Computer Science",
+    "phone": "+92-300-1234567",
+    "email": "ayesha.khan@xyzcollege.edu",
+    "role": "Faculty",
+    "photo": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Ali Raza",
+    "designation": "Event Coordinator",
+    "department": "Arts & Culture Club",
+    "phone": "+92-321-7654321",
+    "email": "ali.raza@xyzcollege.edu",
+    "role": "Student",
+    "photo": "https://randomuser.me/api/portraits/men/46.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Prof. Salman Ahmed",
+    "designation": "Sports Director",
+    "department": "Sports Department",
+    "phone": "+92-345-9876543",
+    "email": "salman.ahmed@xyzcollege.edu",
+    "role": "Faculty",
+    "photo": "https://randomuser.me/api/portraits/men/47.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Maria Siddiqui",
+    "designation": "Head of Business Administration",
+    "department": "Business Administration",
+    "phone": "+92-300-2223344",
+    "email": "maria.siddiqui@xyzcollege.edu",
+    "role": "Faculty",
+    "photo": "https://randomuser.me/api/portraits/women/50.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Bilal Khan",
+    "designation": "President - Student Council",
+    "department": "Management Sciences",
+    "phone": "+92-301-5556677",
+    "email": "bilal.khan@xyzcollege.edu",
+    "role": "Student",
+    "photo": "https://randomuser.me/api/portraits/men/52.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Farah Javed",
+    "designation": "Head of Psychology Dept.",
+    "department": "Psychology",
+    "phone": "+92-333-1122334",
+    "email": "farah.javed@xyzcollege.edu",
+    "role": "Faculty",
+    "photo": "https://randomuser.me/api/portraits/women/54.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Sara Ahmed",
+    "designation": "General Secretary - Drama Club",
+    "department": "Performing Arts",
+    "phone": "+92-302-4445566",
+    "email": "sara.ahmed@xyzcollege.edu",
+    "role": "Student",
+    "photo": "https://randomuser.me/api/portraits/women/55.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Prof. Imran Malik",
+    "designation": "Librarian & Research Head",
+    "department": "Library & Research",
+    "phone": "+92-340-6677889",
+    "email": "imran.malik@xyzcollege.edu",
+    "role": "Faculty",
+    "photo": "https://randomuser.me/api/portraits/men/56.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Zainab Ali",
+    "designation": "Treasurer - Student Union",
+    "department": "Finance Club",
+    "phone": "+92-320-7788990",
+    "email": "zainab.ali@xyzcollege.edu",
+    "role": "Student",
+    "photo": "https://randomuser.me/api/portraits/women/57.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Kamran Hussain",
+    "designation": "Dean of Academic Affairs",
+    "department": "Academic Affairs",
+    "phone": "+92-309-8899001",
+    "email": "kamran.hussain@xyzcollege.edu",
+    "role": "Faculty",
+    "photo": "https://randomuser.me/api/portraits/men/58.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Hania nadeem",
+    "designation": "Arts and Dance club",
+    "department": "Arts Deparment",
+    "phone": "+92-309-8899001",
+    "email": "Hania Nadeem@xyzcollege.edu",
+    "role": "Student",
+    "photo": "https://randomuser.me/api/portraits/women/58.jpg"
+  },
+  {
+    "id": 12,
+    "name": "john Lavy",
+    "designation": "Sports and Music club ",
+    "department": "AI Department",
+    "phone": "+92-309-8899001",
+    "email": "John@xyzcollege.edu",
+    "role": "Student",
+    "photo": "https://randomuser.me/api/portraits/men/59.jpg"
+  }
+
+
+],
+    "feedback": [
+      {
+        "id": 1,
+        "name": "Talib Hussain",
+        "email": "talib@example.com",
+        "userType": "Student",
+        "eventAttended": "TechFest 2025",
+        "rating": 5,
+        "comments": "Amazing event, well-organized and very engaging!"
+      },
+      {
+        "id": 2,
+        "name": "Fatima Zahra",
+        "email": "fatima@example.com",
+        "userType": "Faculty",
+        "eventAttended": "Cultural Week",
+        "rating": 4,
+        "comments": "Great participation from students, vibrant atmosphere."
+      }
+    ]
+  },
+    "college": {
+      "name": "XYZ College of Engineering",
+      "location": "Karachi, Pakistan",
+      "affiliation": "Affiliated with ABC University",
+      "highlights": [
+        "Ranked among top 10 colleges",
+        "State-of-the-art research labs",
+        "Active student clubs and societies"
+      ]
+    },
+
+  "departments": [
+    {
+      "name": "Computer Science and Engineering",
+      "head": "Dr. Aisha Khan",
+      "location": "Block A, Main Campus",
+      "affiliation": "Faculty of Engineering, ABC University",
+      "highlights": [
+        "Cutting-edge research in AI and Machine Learning",
+        "Industry collaborations with tech giants",
+        "Annual coding competitions and hackathons"
+      ]
+    },
+    {
+      "name": "Electrical Engineering",
+      "head": "Prof. Omar Siddiqui",
+      "location": "Block B, Main Campus",
+      "affiliation": "Faculty of Engineering, ABC University",
+      "highlights": [
+        "Focus on renewable energy and smart grids",
+        "Well-equipped electronics labs",
+        "Strong internship programs"
+      ]
+    },
+    {
+      "name": "Mechanical Engineering",
+      "head": "Dr. Sara Malik",
+      "location": "Block C, Main Campus",
+      "affiliation": "Faculty of Engineering, ABC University",
+      "highlights": [
+        "Advanced robotics and automation research",
+        "Hands-on workshops and industry visits",
+        "Robotics club and competitions"
+      ]
+    },
+    {
+      "name": "Civil Engineering",
+      "head": "Prof. Kamran Ali",
+      "location": "Block D, Main Campus",
+      "affiliation": "Faculty of Engineering, ABC University",
+      "highlights": [
+        "Urban planning and sustainable infrastructure",
+        "Regular fieldwork and site visits",
+        "Strong alumni network in construction industry"
+      ]
+    },
+    {
+      "name": "Chemical Engineering",
+      "head": "Dr. Nadia Raza",
+      "location": "Science Building, Main Campus",
+      "affiliation": "Faculty of Engineering, ABC University",
+      "highlights": [
+        "Material science and process engineering",
+        "Partnerships with pharmaceutical companies",
+        "Advanced chemical laboratories"
+      ]
+    },
+    {
+      "name": "Environmental Sciences",
+      "head": "Prof. Imran Qureshi",
+      "location": "Environmental Studies Center",
+      "affiliation": "Faculty of Science, ABC University",
+      "highlights": [
+        "Research on climate change and sustainability",
+        "Community environmental projects",
+        "Modern analytical labs"
+      ]
+    },
+    {
+      "name": "Business Administration",
+      "head": "Dr. Maria Ahmed",
+      "location": "Business School, North Campus",
+      "affiliation": "Faculty of Management Sciences, ABC University",
+      "highlights": [
+        "Entrepreneurship and leadership programs",
+        "International student exchange",
+        "Strong corporate internship network"
+      ]
+    },
+    {
+      "name": "Architecture",
+      "head": "Prof. Tariq Mahmood",
+      "location": "Design Studios, Arts Block",
+      "affiliation": "Faculty of Architecture, ABC University",
+      "highlights": [
+        "Innovative architectural design projects",
+        "Urban heritage conservation initiatives",
+        "Collaboration with city planning authorities"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "head": "Dr. Farah Iqbal",
+      "location": "Science Building, Main Campus",
+      "affiliation": "Faculty of Science, ABC University",
+      "highlights": [
+        "Applied and theoretical mathematics research",
+        "Math club and academic competitions",
+        "Strong support for graduate studies"
+      ]
+    },
+    {
+      "name": "Physics",
+      "head": "Prof. Zain Siddiqui",
+      "location": "Science Building, Main Campus",
+      "affiliation": "Faculty of Science, ABC University",
+      "highlights": [
+        "Research in quantum mechanics and astrophysics",
+        "Advanced laboratory facilities",
+        "Guest lectures from leading physicists"
+      ]
+    }
+  ]
+
+
+
+}
